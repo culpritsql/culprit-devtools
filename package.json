@@ -1,6 +1,6 @@
 {
   "name": "@culpritsql/devtools",
-  "version": "0.6.22",
+  "version": "0.6.23",
   "description": "In-app SQL DevTools HUD, N+1 burst detector, and interactive EXPLAIN, deadlock, and Extended Events (.xel) inspector for React and Node.js.",
   "license": "MIT",
   "type": "module",
@@ -33,7 +33,7 @@
   },
   "dependencies": {
     "@culpritsql/plan-viewer": "^0.6.10",
-    "@culpritsql/plans": "^0.6.30",
+    "@culpritsql/plans": "^0.6.32",
     "lucide-react": "^1.16.0"
   },
   "peerDependencies": {
