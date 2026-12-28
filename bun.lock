@@ -5,8 +5,8 @@
     "": {
       "name": "@culpritsql/devtools",
       "dependencies": {
-        "@culpritsql/plan-viewer": "^0.13.0",
-        "@culpritsql/plans": "^0.10.1",
+        "@culpritsql/plan-viewer": "^0.15.0",
+        "@culpritsql/plans": "^0.11.0",
         "lucide-react": "^1.16.0",
       },
       "devDependencies": {
@@ -25,9 +25,9 @@
     },
   },
   "packages": {
-    "@culpritsql/plan-viewer": ["@culpritsql/plan-viewer@0.13.0", "", { "dependencies": { "lucide-react": "1.96.0" }, "peerDependencies": { "react": "^18.0.0 || ^19.0.0" } }, "sha512-BIeUJynmtZC3+yq5POJkQ9lcX94p9whxLE85SgzOwZJFRO4bCmkRIo8zvZilLQQfBK6JRxRTT7Th+b14xCj+9Q=="],
+    "@culpritsql/plan-viewer": ["@culpritsql/plan-viewer@0.15.0", "", { "dependencies": { "lucide-react": "1.96.0" }, "peerDependencies": { "react": "^18.0.0 || ^19.0.0" } }, "sha512-3Y7ZBRf3wqcGgFbEDcxMItHdAFk+w/VkbyBJFqACzy0DWXAj9oPBwy5ledvmz9e1FOfHGqkKBVPKACHdBFU3wg=="],
 
-    "@culpritsql/plans": ["@culpritsql/plans@0.10.1", "", {}, "sha512-Wuix+e45EiueW3yYJoNbKBi2egn+Usswlqpvm/F+F66RNA0Nfbby56wOvChTTGOIiv1nUvhjf9pxvA1jNKnb9A=="],
+    "@culpritsql/plans": ["@culpritsql/plans@0.11.0", "", {}, "sha512-6jzayXNP+BBFNUje6po3gU+G5jxA5K5dA/3OFphqnYgghhuUasksxfwFIzgFW4zX+0L8dhrBCmBn/bsJ+y6qnQ=="],
 
     "@esbuild/aix-ppc64": ["@esbuild/aix-ppc64@0.25.12", "", { "os": "aix", "cpu": "ppc64" }, "sha512-Hhmwd6CInZ3dwpuGTF8fJG6yoWmsToE+vYgD4nytZVxcu1ulHpUQRAB1UJ8+N1Am3Mz4+xOByoQoSZf4D+CpkA=="],
 
