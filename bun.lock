@@ -5,8 +5,8 @@
     "": {
       "name": "@culpritsql/devtools",
       "dependencies": {
-        "@culpritsql/plan-viewer": "^0.12.2",
-        "@culpritsql/plans": "^0.9.2",
+        "@culpritsql/plan-viewer": "^0.13.0",
+        "@culpritsql/plans": "^0.10.1",
         "lucide-react": "^1.16.0",
       },
       "devDependencies": {
@@ -25,9 +25,9 @@
     },
   },
   "packages": {
-    "@culpritsql/plan-viewer": ["@culpritsql/plan-viewer@0.12.2", "", { "dependencies": { "lucide-react": "1.91.0" }, "peerDependencies": { "react": "^18.0.0 || ^19.0.0" } }, "sha512-viT3wliaRFVy8++a9fufyLTo+7VEoCOGj0zm2VzkD9+VsGSSGIKIFCmt4zjzyfAdJ71kYYs6SkLkZZSd/7fQcA=="],
+    "@culpritsql/plan-viewer": ["@culpritsql/plan-viewer@0.13.0", "", { "dependencies": { "lucide-react": "1.96.0" }, "peerDependencies": { "react": "^18.0.0 || ^19.0.0" } }, "sha512-BIeUJynmtZC3+yq5POJkQ9lcX94p9whxLE85SgzOwZJFRO4bCmkRIo8zvZilLQQfBK6JRxRTT7Th+b14xCj+9Q=="],
 
-    "@culpritsql/plans": ["@culpritsql/plans@0.9.2", "", {}, "sha512-8h6uXJl3XRAUjbq76CTUwFraVqh+8sdjJSMZ2tOlqkBiNsvX0imXnA1zreaFD7dqBGuYnU6VoJxjq5sbdVO4+Q=="],
+    "@culpritsql/plans": ["@culpritsql/plans@0.10.1", "", {}, "sha512-Wuix+e45EiueW3yYJoNbKBi2egn+Usswlqpvm/F+F66RNA0Nfbby56wOvChTTGOIiv1nUvhjf9pxvA1jNKnb9A=="],
 
     "@esbuild/aix-ppc64": ["@esbuild/aix-ppc64@0.25.12", "", { "os": "aix", "cpu": "ppc64" }, "sha512-Hhmwd6CInZ3dwpuGTF8fJG6yoWmsToE+vYgD4nytZVxcu1ulHpUQRAB1UJ8+N1Am3Mz4+xOByoQoSZf4D+CpkA=="],
 
@@ -103,6 +103,6 @@
 
     "undici-types": ["undici-types@6.21.0", "", {}, "sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ=="],
 
-    "@culpritsql/plan-viewer/lucide-react": ["lucide-react@1.91.0", "", { "peerDependencies": { "@types/react": "*", "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0" }, "optionalPeers": ["@types/react"] }, "sha512-v8ouIvdloBZ/EMVvyCNvQ9wipkMRlo0XKEotm8cQdquuZOwfhUdh8WFSdCJpejPrFGC6Pjv2PbFajRVH8oZ7Ug=="],
+    "@culpritsql/plan-viewer/lucide-react": ["lucide-react@1.96.0", "", { "peerDependencies": { "@types/react": "*", "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0" }, "optionalPeers": ["@types/react"] }, "sha512-ctA7nWIg+xWPGZZDZbvoQuwelmaE0jFLu4NDujKRCLvIH49gV7K/IC0ed+B45YeKo3Gxkd7cEnbups/9k07hhw=="],
   }
 }
