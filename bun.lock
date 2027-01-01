@@ -6,7 +6,7 @@
       "name": "@culpritsql/devtools",
       "dependencies": {
         "@culpritsql/plan-viewer": "^0.16.0",
-        "@culpritsql/plans": "^0.12.0",
+        "@culpritsql/plans": "^0.12.1",
         "lucide-react": "^1.16.0",
       },
       "devDependencies": {
@@ -27,7 +27,7 @@
   "packages": {
     "@culpritsql/plan-viewer": ["@culpritsql/plan-viewer@0.16.0", "", { "dependencies": { "lucide-react": "1.96.0" }, "peerDependencies": { "react": "^18.0.0 || ^19.0.0" } }, "sha512-mvoyBbytTVCGDhNIcN5SpxiYmun2lJtEIeCn9wXGs1B/RTWppgjFZTYQSJhIuAkeIqXRNs2j+hv4e3XJT6jbXQ=="],
 
-    "@culpritsql/plans": ["@culpritsql/plans@0.12.0", "", {}, "sha512-z6GD9TeClOfaYCRGIiJu08BYv9OlM8yZlm+tsNwFPx25FeLcADHsYZU75k+HmWcO2x1dYkZBXeItygmkprpQ6w=="],
+    "@culpritsql/plans": ["@culpritsql/plans@0.12.1", "", {}, "sha512-Lc7Xr1chkqlm9bjOn8gNYsh24LC9hoOKFJMMxIGpZTlwigCDJTPHcZ7OPQIKQi2+chh6bYGaEEKIgHBn7UyQnw=="],
 
     "@esbuild/aix-ppc64": ["@esbuild/aix-ppc64@0.25.12", "", { "os": "aix", "cpu": "ppc64" }, "sha512-Hhmwd6CInZ3dwpuGTF8fJG6yoWmsToE+vYgD4nytZVxcu1ulHpUQRAB1UJ8+N1Am3Mz4+xOByoQoSZf4D+CpkA=="],
 
